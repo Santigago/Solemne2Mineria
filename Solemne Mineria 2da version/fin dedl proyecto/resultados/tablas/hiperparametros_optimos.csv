@@ -1,0 +1,7 @@
+Modelo,Parámetros Óptimos
+Regresión Logística,"C = 1.0, penalty = 'l2'"
+Árbol de Decisión,"max_depth = 5, min_samples_split = 5"
+K-NN,"n_neighbors = 11, weights = 'distance', p = 2"
+Naive Bayes,var_smoothing = 'auto'
+SVM (RBF),"C = 1.0, gamma = 'scale'"
+Red Neuronal (MLP),"hidden_layer_sizes = (32,16), alpha = 0.001, learning_rate_init = 0.001"

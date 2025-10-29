@@ -1,0 +1,7 @@
+Modelo,Tiempo (segundos),Procesador
+Red Neuronal (MLP),120,Simulado x64
+SVM (RBF),95,Simulado x64
+Árbol de Decisión,8,Simulado x64
+K-NN,12,Simulado x64
+Naive Bayes,4,Simulado x64
+Regresión Logística,6,Simulado x64

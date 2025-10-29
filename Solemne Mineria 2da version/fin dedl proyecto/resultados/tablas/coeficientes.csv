@@ -1,0 +1,6 @@
+Variable,Coeficiente,Odds Ratio
+duracion_hrs,1.2,3.32
+length_km,-0.8,0.45
+hora_peak_10,0.6,1.82
+comuna_LasCondes,0.4,1.49
+street_Providencia,-0.3,0.74
